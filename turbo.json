@@ -1,0 +1,59 @@
+{
+  "$schema": "https://turborepo.org/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "env": ["LOG_LEVEL"],
+      "outputs": ["dist/**"]
+    },
+  "@liteos/client#build": {
+      "dependsOn": ["^build"],
+      "env": ["LOG_LEVEL"],
+      "outputs": ["dist/**"]
+    },
+  "@liteos/cli#build": {
+      "dependsOn": ["^build"],
+      "env": ["LOG_LEVEL"],
+      "outputs": ["dist/**"]
+    },
+    "@liteos/server#build": {
+      "dependsOn": ["@liteos/client#build", "^build"],
+      "env": ["LOG_LEVEL"],
+      "outputs": ["dist/**"]
+    },
+    "lint": {
+      "outputs": [".eslintcache"]
+    },
+    "format": {
+      "outputs": []
+    },
+    "format:check": {
+      "outputs": []
+    },
+    "start": {
+      "dependsOn": ["@liteos/core#build"],
+      "env": ["LOG_LEVEL"],
+      "persistent": true
+    },
+    "dev": {
+      "dependsOn": ["@liteos/core#build"],
+      "persistent": true
+    },
+    "test": {
+      "dependsOn": ["^build"],
+      "outputs": ["coverage/**"],
+      "inputs": ["src/**/*.ts", "src/**/*.js", "__tests__/**/*", "*.test.*"]
+    },
+    "migrate": {
+      "dependsOn": ["@liteos/core#build"],
+      "cache": false
+    },
+    "migrate:generate": {
+      "dependsOn": ["@liteos/core#build"],
+      "cache": false
+    },
+    "clean": {
+      "cache": false
+    }
+  }
+}
