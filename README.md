@@ -194,18 +194,5 @@ We welcome contributions from the community! Please read our `CONTRIBUTING.md` g
 
 ## 📜 License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
-## 🎓 Citation
-
-If you use LiteOS in your research, please cite our paper:
-
-```bibtex
-@article{walters2025eliza,
-  title={LiteOS: A Web3 friendly AI Agent Operating System},
-  author={Walters, Shaw and Gao, Sam and Nerd, Shakker and Da, Feng and Williams, Warren and Meng, Ting-Chien and Han, Hunter and He, Frank and Zhang, Allen and Wu, Ming and others},
-  journal={arXiv preprint arXiv:2501.06781},
-  year={2025}
-}
-```
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details. 
   
